@@ -1,4 +1,4 @@
-# Hi there, I'm Kalyan Mandal 👋
+# Hi there, I'm Suman Mandal 👋
 
 ### 🎓 B.Tech Computer Science & Engineering | AI & ML
 **Aspiring AI/ML Engineer | Computer Vision Enthusiast | Developer**
